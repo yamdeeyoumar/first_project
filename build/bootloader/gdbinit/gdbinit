@@ -1,0 +1,2 @@
+source D:/MASTER/proj/espidf/first_project/build/bootloader/gdbinit/symbols
+source D:/MASTER/proj/espidf/first_project/build/bootloader/gdbinit/connect
